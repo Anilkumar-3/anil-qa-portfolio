@@ -579,9 +579,9 @@ export default function Home() {
 
             <a
               className="social-link"
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/anilkumar-patva-7b6240120/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               <Linkedin size={18} />
               LinkedIn
@@ -591,7 +591,7 @@ export default function Home() {
               className="social-link"
               href="https://github.com/Anilkumar-3/anil-qa-portfolio"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               <Github size={18} />
               GitHub
